@@ -30,7 +30,7 @@
 ## Recent Changes
 - 2026-10-14: Connected the project to GitHub.
 - 2026-10-14: Replaced the starter page with the "Coming Soon" stamp page and LinkedIn link.
-- 2026-10-14: Switched the colors to pastel pinks, removed the gold pin, and added the mouse tilt on the stamp.
+- 2026-10-14: Switched the colors to pastel pinks, removed the gold pin and star divider, and added the mouse tilt on the stamp.
 - 2026-10-14: Set up automatic publishing to bylilia.me through GitHub Pages.
 
 ## How to Customize

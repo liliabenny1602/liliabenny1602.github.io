@@ -16,17 +16,11 @@ export default function Home() {
                 <span className="block translate-x-[10%]">Soon</span>
               </h1>
 
-              <div aria-hidden className="mx-auto mt-9 flex w-40 items-center gap-3 text-berry/70">
-                <span className="h-px flex-1 bg-current" />
-                <span className="text-xs">✦</span>
-                <span className="h-px flex-1 bg-current" />
-              </div>
-
               <a
                 href="https://www.linkedin.com/in/bylilia"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="animate-fade-up group mt-7 inline-block whitespace-nowrap text-[clamp(0.95rem,3.6vw,1.35rem)] tracking-[0.08em] sm:tracking-[0.12em] text-berry [animation-delay:400ms]"
+                className="animate-fade-up group mt-10 inline-block whitespace-nowrap text-[clamp(0.95rem,3.6vw,1.35rem)] tracking-[0.08em] sm:tracking-[0.12em] text-berry [animation-delay:400ms]"
               >
                 <span className="border-b border-berry/40 pb-1 transition-colors duration-300 group-hover:border-berry">
                   say hello on linkedin
