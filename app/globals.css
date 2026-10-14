@@ -1,0 +1,65 @@
+@import "tailwindcss";
+
+:root {
+  --rose: #f9e1e6;
+  --line: #ffffff;
+  --stamp: #f5ced8;
+  --paper: #fbf8ef;
+  --ink: #2e2b29;
+  --berry: #a8506b;
+}
+
+@theme inline {
+  --color-rose: var(--rose);
+  --color-line: var(--line);
+  --color-stamp: var(--stamp);
+  --color-paper: var(--paper);
+  --color-ink: var(--ink);
+  --color-berry: var(--berry);
+  --font-script: var(--font-script);
+  --font-display: var(--font-display);
+}
+
+body {
+  background: var(--rose);
+  color: var(--ink);
+}
+
+@keyframes settle {
+  from {
+    opacity: 0;
+    transform: translateY(14px) rotate(-1.5deg);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) rotate(0deg);
+  }
+}
+
+@keyframes fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-settle {
+  animation: settle 1s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.animate-fade-up {
+  animation: fade-up 0.9s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-settle,
+  .animate-fade-up {
+    animation: none;
+  }
+}
+
+/* bylilia coming-soon palette (pink) */
