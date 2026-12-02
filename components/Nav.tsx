@@ -11,7 +11,7 @@ function NavLink({ href, label, active, onClick }: { href: string; label: string
       href={href}
       onClick={onClick}
       aria-current={active ? "page" : undefined}
-      className={`relative text-[0.8rem] uppercase tracking-[0.2em] transition-colors duration-300 hover:text-berry ${
+      className={`relative text-[0.8rem] tracking-[0.12em] transition-colors duration-300 hover:text-berry ${
         active ? "text-berry" : "text-ink/80"
       }`}
     >
@@ -60,7 +60,7 @@ export function Nav() {
           onClick={() => setOpen((o) => !o)}
           aria-expanded={open}
           aria-controls="mobile-menu"
-          className="font-type text-[0.8rem] uppercase tracking-[0.2em] text-ink md:hidden"
+          className="font-type text-[0.8rem] tracking-[0.12em] text-ink md:hidden"
         >
           {open ? "close" : "menu"} <span aria-hidden>⟡</span>
         </button>

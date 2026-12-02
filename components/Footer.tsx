@@ -16,7 +16,7 @@ export function Footer() {
         <p className="max-w-xl font-serif text-[1.35rem] leading-snug text-ink/85">
           lilia benny ౨ৎ freelancer
         </p>
-        <ul className="flex flex-wrap items-center justify-center gap-x-3 gap-y-2 text-[0.8rem] uppercase tracking-[0.18em] text-ink/75">
+        <ul className="flex flex-wrap items-center justify-center gap-x-3 gap-y-2 text-[0.8rem] tracking-[0.1em] text-ink/75">
           {links.map((l) => (
             <li key={l.label} className="flex items-center gap-3">
               {l.external ? (
@@ -33,7 +33,7 @@ export function Footer() {
               </span>
             </li>
           ))}
-          <li className="normal-case tracking-[0.06em]">
+          <li className="tracking-[0.06em]">
             {site.email ? (
               <a href={`mailto:${site.email}`} className="transition-colors hover:text-berry">
                 {site.email}
