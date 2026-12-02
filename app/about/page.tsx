@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
-import { Button, Card, Heading, Kicker, type Tone } from "@/components/Paper";
-import { Daisy, FairyWings, PaperClip, Sparkle, Tape, WingedFrame } from "@/components/Decor";
-import { site } from "@/lib/site";
+import { Card, Heading, type Tone } from "@/components/Paper";
+import { Daisy, PaperClip, Sparkle, Tape, WingedFrame } from "@/components/Decor";
 
 export const metadata: Metadata = {
   title: "about lilia benny ♡",
@@ -14,19 +13,13 @@ const feels: { word: string; text: string; tone: Tone; tilt: string }[] = [
   { word: "kind and honest.", text: "i'll tell you what isn't working and suggest what to try.", tone: "sage", tilt: "sm:-rotate-1 sm:mt-4" },
 ];
 
-const sayHelloHref = site.email ? `mailto:${site.email}` : "/contact";
-
 export default function About() {
   return (
     <>
       <section className="px-5 pt-20 sm:px-10">
         <div className="mx-auto grid max-w-6xl items-center gap-16 lg:grid-cols-12 lg:gap-10">
           <div className="lg:col-span-7">
-            <Kicker>About</Kicker>
-            <Heading as="h1" className="mt-4 text-[clamp(2.5rem,5.6vw,4.4rem)]">
-              part marketer, part designer, part <em className="text-berry">linkedin fairy</em>{" "}
-              <span className="whitespace-nowrap text-berry">ʚ♡ɞ</span>
-            </Heading>
+            <h1 className="font-script text-[clamp(2.6rem,5vw,3.6rem)] leading-none text-berry">About</h1>
 
             <Card punched className="mt-12 py-10 pl-12 pr-8 sm:pl-16 sm:pr-12 lg:-rotate-[0.6deg]">
               <PaperClip className="absolute -top-6 right-10 rotate-6" />
@@ -69,24 +62,6 @@ export default function About() {
               </li>
             ))}
           </ul>
-        </div>
-      </section>
-
-      <section className="px-5 pt-32 sm:px-10">
-        <div className="relative mx-auto max-w-2xl">
-          <FairyWings className="absolute -top-16 left-1/2 w-56 -translate-x-1/2 opacity-90" />
-          <Card tone="petal" className="relative px-8 py-12 text-center sm:px-14">
-            <Heading symbol="౨ৎ" className="text-[clamp(1.9rem,3.6vw,2.6rem)]">
-              why &quot;linkedin fairy&quot;?
-            </Heading>
-            <p className="mx-auto mt-5 max-w-lg text-[1.08rem] leading-relaxed text-ink/85">
-              it&apos;s my gentler answer to the linkedin warrior. i&apos;d rather be useful, thoughtful and personal than loud.
-            </p>
-            <Button href={sayHelloHref} className="mt-8">
-              say hello
-            </Button>
-          </Card>
-          <Sparkle className="animate-twinkle absolute -right-4 -bottom-4" size={34} />
         </div>
       </section>
     </>
