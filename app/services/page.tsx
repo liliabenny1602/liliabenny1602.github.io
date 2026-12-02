@@ -55,7 +55,7 @@ export default function Services() {
           <Daisy className="absolute -top-2 right-4 rotate-12 sm:right-16" size={44} />
           <Kicker>Services</Kicker>
           <Heading as="h1" className="mt-4 text-[clamp(2.5rem,6vw,4.4rem)]">
-            one person looking after your brand&apos;s online world <span className="text-berry">♡</span>
+            one person looking after your brand&apos;s online world ♡
           </Heading>
           <Flourish className="mx-auto mt-8 w-48 text-wingline" />
         </div>
@@ -75,7 +75,7 @@ export default function Services() {
               </Heading>
               <p className="mt-4 leading-relaxed text-ink/85">{s.text}</p>
               <p className="mt-6 inline-block border border-ink/40 bg-paper/70 px-3 py-2 font-type text-[0.85rem] leading-snug">
-                <span aria-hidden className="text-berry">
+                <span aria-hidden>
                   ʚ{" "}
                 </span>
                 good for: {s.goodFor}

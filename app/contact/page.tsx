@@ -17,7 +17,7 @@ export default function Contact() {
           <Daisy className="absolute -top-4 right-2 rotate-12 sm:right-16" size={44} />
           <Kicker>Contact</Kicker>
           <Heading as="h1" className="mt-4 text-[clamp(2.5rem,6vw,4.4rem)]">
-            tell me about your brand <span className="text-berry">♡</span>
+            tell me about your brand ♡
           </Heading>
           <p className="mx-auto mt-5 max-w-md text-[1.08rem] leading-relaxed text-ink/80">
             share what you&apos;re building and what feels stuck. a few honest lines are enough.

@@ -13,8 +13,8 @@ export function Footer() {
       <div aria-hidden className="mx-auto h-px max-w-6xl bg-ink/15" />
       <div className="mx-auto flex max-w-6xl flex-col items-center gap-6 pt-12 text-center">
         <Flourish className="w-40 text-wingline" />
-        <p className="max-w-xl font-serif text-[1.35rem] italic leading-snug text-ink/85">
-          lilia benny <span className="not-italic text-berry">౨ৎ</span> freelancer
+        <p className="max-w-xl font-serif text-[1.35rem] leading-snug text-ink/85">
+          lilia benny ౨ৎ freelancer
         </p>
         <ul className="flex flex-wrap items-center justify-center gap-x-3 gap-y-2 text-[0.8rem] uppercase tracking-[0.18em] text-ink/75">
           {links.map((l) => (

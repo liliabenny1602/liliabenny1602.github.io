@@ -54,9 +54,8 @@ export default function Home() {
                 <TiltOnHover>
                   <Card punched className="animate-settle px-8 py-11 sm:px-12 lg:rotate-1 [--settle-turn:3deg] [animation-delay:150ms]">
                     <PaperClip className="absolute -top-7 right-10 rotate-[8deg]" />
-                    <Heading as="h1" className="text-[clamp(2.4rem,4.6vw,3.6rem)]">
-                      i design, run and grow your brand&apos;s <em className="text-berry">online world</em>{" "}
-                      <span className="text-berry">♡</span>
+                    <Heading as="h1" className="text-[clamp(1.9rem,2.8vw,2.4rem)] leading-[1.12]">
+                      i design, run and grow your brand&apos;s online world ♡
                     </Heading>
                     <Button href={bookingHref} className="mt-8">
                       book a call
@@ -95,7 +94,7 @@ export default function Home() {
               <Card key={p.title} tone={p.tone} className={`px-6 pb-8 pt-9 transition-transform duration-500 hover:-translate-y-1.5 hover:rotate-0 ${p.shift}`}>
                 <Tape className={p.tape} />
                 <h3 className="font-serif text-[1.65rem] font-medium leading-tight">
-                  <span aria-hidden className="mr-1.5 text-berry">
+                  <span aria-hidden className="mr-1.5">
                     ʚ
                   </span>
                   {p.title}

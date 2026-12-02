@@ -91,7 +91,7 @@ export function Heading({
   return (
     <Tag className={`font-serif font-medium lowercase leading-[1.02] tracking-[-0.01em] text-ink ${className}`}>
       {symbol && (
-        <span aria-hidden className="mr-2 inline-block text-[0.7em] text-berry">
+        <span aria-hidden className="mr-2 inline-block text-[0.7em]">
           {symbol}
         </span>
       )}

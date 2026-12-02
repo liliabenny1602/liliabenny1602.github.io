@@ -23,7 +23,7 @@ export default function About() {
 
             <Card punched className="mt-12 py-10 pl-12 pr-8 sm:pl-16 sm:pr-12 lg:-rotate-[0.6deg]">
               <PaperClip className="absolute -top-6 right-10 rotate-6" />
-              <p className="font-serif text-[1.5rem] italic leading-snug">
+              <p className="font-serif text-[1.5rem] leading-snug">
                 hi, i&apos;m lilia. i help brands design, run and grow their online world.
               </p>
               <p className="mt-5 leading-relaxed text-ink/85">
@@ -52,7 +52,7 @@ export default function About() {
                 <Card tone={f.tone} className={`h-full px-6 pb-8 pt-9 transition-transform duration-500 hover:rotate-0 ${f.tilt}`}>
                   <Tape className="-top-3 left-1/2 -translate-x-1/2 rotate-2" />
                   <p className="font-serif text-[1.7rem] font-medium leading-tight">
-                    <span aria-hidden className="mr-2 text-berry">
+                    <span aria-hidden className="mr-2">
                       •
                     </span>
                     {f.word}

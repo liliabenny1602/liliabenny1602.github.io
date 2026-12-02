@@ -51,6 +51,7 @@
 - 2026-12-03: Removed the extra little labels (folder tab, typewriter index card, card numbers, photo caption). Page names above headlines are now in cursive. Cursive words are capitalized ("Lilia Benny"). Locked the Work page behind a "Coming Soon" padlock. Added your email.
 - 2026-12-03: Removed the line under the homepage headline and squared off the rounded corners (page edge, pink folder, buttons, form bubbles).
 - 2026-12-03: Removed the "part marketer, part designer, part linkedin fairy" headline and the "why linkedin fairy?" card from the About page.
+- 2026-12-03: Made the homepage headline smaller, like a note. Headlines and lines of text are now one color and one style throughout (no pink words or italic words mixed in).
 - 2026-12-03: Shortened the footer line to "lilia benny ౨ৎ freelancer".
 
 ## How to Customize
