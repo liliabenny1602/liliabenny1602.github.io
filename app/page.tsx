@@ -1,5 +1,5 @@
 import { Button, Card, Heading, TextLink } from "@/components/Paper";
-import { Daisy, PaperClip, Polaroid, Sparkle, Tape, WingedFrame } from "@/components/Decor";
+import { Clover, Daisy, PaperClip, Polaroid, Sparkle, Tape, WingedFrame } from "@/components/Decor";
 import { Stamp } from "@/components/Stamp";
 import { TiltOnHover } from "@/components/TiltOnHover";
 import { bookingHref } from "@/lib/site";
@@ -69,7 +69,7 @@ export default function Home() {
                   <Polaroid className="rotate-3" />
                   <Tape className="-top-3 left-1/2 -translate-x-1/2 -rotate-3" />
                 </div>
-                <div aria-hidden className="ml-10 mt-6 h-20 w-28 -rotate-6 bg-sage shadow-[0_10px_20px_-10px_rgba(70,55,40,0.5)]" />
+                <Clover className="ml-8 mt-4 -rotate-12 drop-shadow-[0_8px_10px_rgba(70,55,40,0.3)]" size={104} />
                 <Daisy className="absolute -bottom-6 right-4 rotate-12" size={52} />
                 <Sparkle className="animate-twinkle absolute -right-3 top-1/2 [animation-delay:.7s]" size={30} />
               </div>

@@ -299,3 +299,27 @@ export function Polaroid({
     </figure>
   );
 }
+
+/* Four-leaf clover made of four little hearts */
+export function Clover({ className = "", size = 110 }: { className?: string; size?: number }) {
+  const id = cleanId(useId());
+  const leaf = "M0 0 C -14 -6 -23 -18 -19 -29 C -16 -37 -5 -37 0 -29 C 5 -37 16 -37 19 -29 C 23 -18 14 -6 0 0 Z";
+  return (
+    <svg aria-hidden width={size} height={size} viewBox="-48 -48 96 110" className={className}>
+      <defs>
+        <linearGradient id={`c${id}`} x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stopColor="#c9d3a6" />
+          <stop offset="1" stopColor="#9fae74" />
+        </linearGradient>
+      </defs>
+      <path d="M0 2 C 4 20 12 38 26 56" fill="none" stroke="#7f8f55" strokeWidth="3" strokeLinecap="round" />
+      {[45, 135, 225, 315].map((a) => (
+        <g key={a} transform={`rotate(${a})`}>
+          <path d={leaf} fill={`url(#c${id})`} stroke="#7f8f55" strokeWidth="1.4" strokeLinejoin="round" />
+          <path d="M0 -3 L0 -24" stroke="#eef2dc" strokeWidth="1" strokeLinecap="round" opacity="0.8" />
+        </g>
+      ))}
+      <circle r="2.4" fill="#7f8f55" />
+    </svg>
+  );
+}

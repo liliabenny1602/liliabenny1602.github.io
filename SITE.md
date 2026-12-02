@@ -8,7 +8,7 @@
 - Symbols: only the little symbols from the copy (౨ৎ ୨ৎ ᭪༊ ⟡ ʚ ♡ ʚ♡ɞ). Never emojis.
 - Colors:
   - Olive green border around the whole site `#8C9A5B` (moss)
-  - Cream paper page `#F1EBDD` (parchment) and cream cards `#FBF8EF` (paper)
+  - Soft off-white page `#F8F5EE` (parchment) and cream cards `#FBF8EF` (paper)
   - Pink cards `#ECC1CD` (petal), deeper pink folder `#D59AAB` (blush)
   - Pale blue cards `#CDDBE7` (sky), sage green cards `#B7C294` (sage), butter yellow `#F4EBBD` (butter)
   - Fairy wing pinks `#F3C3D3` / `#DF8EAB`
@@ -21,7 +21,7 @@
   - Small Noto fonts load only the decorative symbols so they look right on every device.
 
 ## Pages
-- **Home** (`/`) - A pink folder holding the fairy-winged oval frame, the main headline card with "book a call" (no extra line under the headline), and a taped meadow photo. Then "what i can take off your plate" (three taped notes), "how we work together" (three steps on lined notebook paper), "hi, i'm lilia" (a meadow photo plus a blue card), and a pink postage stamp asking "have a brand world that needs some care?".
+- **Home** (`/`) - A pink folder holding the fairy-winged oval frame, the main headline card with "book a call", a taped meadow photo and a little four-leaf clover, and a taped meadow photo. Then "what i can take off your plate" (three taped notes), "how we work together" (three steps on lined notebook paper), "hi, i'm lilia" (a meadow photo plus a blue card), and a pink postage stamp asking "have a brand world that needs some care?".
 - **Services** (`/services`) - Five service cards in pink, blue, cream, sage and butter, each with a "good for" label, plus "not sure what you need?" with a "book a call" button.
 - **Work** (`/work`) - **Locked for now.** A pink postage stamp with a padlock, "Coming Soon" and a password box. Nothing is behind the lock: any password just shows "Coming Soon ♡". The finished project folders are saved in `components/WorkProjects.tsx` for when you're ready.
 - **About** (`/about`) - "About" in cursive, an intro card, the fairy-winged frame and three "what working with me feels like" notes.
@@ -53,6 +53,7 @@
 - 2026-12-03: Removed the line under the homepage headline and squared off the rounded corners (page edge, pink folder, buttons, form bubbles).
 - 2026-12-03: Removed the "part marketer, part designer, part linkedin fairy" headline and the "why linkedin fairy?" card from the About page.
 - 2026-12-03: Made the homepage headline smaller, like a note. Headlines and lines of text are now one color and one style throughout (no pink words or italic words mixed in).
+- 2026-12-03: Swapped the plain green square on the homepage for a four-leaf clover, and made the page background whiter.
 - 2026-12-03: Menu and footer links are now lowercase ("home", "about"...).
 - 2026-12-03: Shortened the footer line to "lilia benny ౨ৎ freelancer".
 
