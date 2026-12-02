@@ -40,7 +40,7 @@ export default function Home() {
       {/* Hero: a pink folder with everything clipped inside */}
       <section className="px-5 pt-10 sm:px-10 sm:pt-12">
         <div className="relative mx-auto max-w-6xl">
-          <div className="relative rounded-[16px] bg-blush px-5 py-12 shadow-[0_20px_40px_-20px_rgba(90,40,55,0.45)] sm:px-10 lg:px-14 lg:py-16">
+          <div className="relative rounded-[3px] bg-blush px-5 py-12 shadow-[0_20px_40px_-20px_rgba(90,40,55,0.45)] sm:px-10 lg:px-14 lg:py-16">
             <div className="grid items-center gap-14 lg:grid-cols-12 lg:gap-8">
               <div className="relative mx-auto w-[58%] max-w-[17rem] lg:col-span-4 lg:w-[66%] lg:max-w-none">
                 <div className="animate-settle [--settle-turn:-6deg]">
@@ -58,9 +58,6 @@ export default function Home() {
                       i design, run and grow your brand&apos;s <em className="text-berry">online world</em>{" "}
                       <span className="text-berry">♡</span>
                     </Heading>
-                    <p className="mt-5 max-w-md text-[1.05rem] leading-relaxed text-ink/80">
-                      websites, design systems, paid ads and organic content, looked after on retainer.
-                    </p>
                     <Button href={bookingHref} className="mt-8">
                       book a call
                     </Button>

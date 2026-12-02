@@ -38,7 +38,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
         <link rel="stylesheet" href={symbolFonts} />
       </head>
       <body className="font-sans antialiased p-2 sm:p-3.5">
-        <div className="grain min-h-[calc(100svh-1rem)] overflow-hidden rounded-[18px] bg-parchment sm:min-h-[calc(100svh-1.75rem)] sm:rounded-[26px]">
+        <div className="grain min-h-[calc(100svh-1rem)] overflow-hidden bg-parchment sm:min-h-[calc(100svh-1.75rem)]">
           <Nav />
           <main>{children}</main>
           <Footer />

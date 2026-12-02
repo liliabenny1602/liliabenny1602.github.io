@@ -26,7 +26,7 @@ export function WorkLock() {
       />
       <button
         type="submit"
-        className="group inline-flex items-center gap-3 whitespace-nowrap rounded-full border border-ink/80 bg-berry py-2.5 pl-6 pr-5 text-[0.95rem] tracking-[0.04em] text-paper shadow-[3px_3px_0_var(--ink)] transition-all duration-300 hover:-translate-y-0.5 hover:shadow-[5px_5px_0_var(--ink)]"
+        className="group inline-flex items-center gap-3 whitespace-nowrap rounded-[2px] border border-ink/80 bg-berry py-2.5 pl-6 pr-5 text-[0.95rem] tracking-[0.04em] text-paper shadow-[3px_3px_0_var(--ink)] transition-all duration-300 hover:-translate-y-0.5 hover:shadow-[5px_5px_0_var(--ink)]"
       >
         unlock
         <span aria-hidden className="transition-transform duration-300 group-hover:rotate-90">

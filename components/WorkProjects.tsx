@@ -52,7 +52,7 @@ export function WorkProjects() {
               <article key={i} className="relative">
                 {/* folder tab */}
                 <div
-                  className={`absolute -top-10 flex h-11 max-w-[85%] items-center rounded-t-[12px] px-6 ${folderTones[i % 3]} ${
+                  className={`absolute -top-10 flex h-11 max-w-[85%] items-center rounded-t-[3px] px-6 ${folderTones[i % 3]} ${
                     flip ? "right-0" : "left-0"
                   }`}
                 >
@@ -65,7 +65,7 @@ export function WorkProjects() {
                 </div>
 
                 <div
-                  className={`grid gap-10 rounded-[16px] px-5 py-12 sm:px-10 md:items-center ${folderTones[i % 3]} ${
+                  className={`grid gap-10 rounded-[3px] px-5 py-12 sm:px-10 md:items-center ${folderTones[i % 3]} ${
                     flip ? "rounded-tr-none md:grid-cols-[1.15fr_0.85fr]" : "rounded-tl-none md:grid-cols-[0.85fr_1.15fr]"
                   } shadow-[0_20px_40px_-20px_rgba(70,55,40,0.45)]`}
                 >

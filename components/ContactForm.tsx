@@ -88,7 +88,7 @@ export function ContactForm() {
           {needs.map((n) => (
             <label key={n} className="cursor-pointer">
               <input type="checkbox" name="help" value={n} className="peer sr-only" />
-              <span className="inline-block rounded-full border border-ink/45 px-4 py-1.5 text-[0.92rem] transition-colors peer-checked:border-berry peer-checked:bg-berry peer-checked:text-paper peer-focus-visible:ring-2 peer-focus-visible:ring-berry/50 hover:border-berry">
+              <span className="inline-block rounded-[2px] border border-ink/45 px-4 py-1.5 text-[0.92rem] transition-colors peer-checked:border-berry peer-checked:bg-berry peer-checked:text-paper peer-focus-visible:ring-2 peer-focus-visible:ring-berry/50 hover:border-berry">
                 {n}
               </span>
             </label>
@@ -112,7 +112,7 @@ export function ContactForm() {
       <button
         type="submit"
         disabled={status === "sending"}
-        className="group inline-flex items-center gap-3 rounded-full border border-ink/80 bg-berry py-3 pl-6 pr-5 text-[0.95rem] tracking-[0.04em] text-paper shadow-[3px_3px_0_var(--ink)] transition-all duration-300 hover:-translate-y-0.5 hover:shadow-[5px_5px_0_var(--ink)] active:translate-y-0 active:shadow-[1px_1px_0_var(--ink)] disabled:opacity-60"
+        className="group inline-flex items-center gap-3 rounded-[2px] border border-ink/80 bg-berry py-3 pl-6 pr-5 text-[0.95rem] tracking-[0.04em] text-paper shadow-[3px_3px_0_var(--ink)] transition-all duration-300 hover:-translate-y-0.5 hover:shadow-[5px_5px_0_var(--ink)] active:translate-y-0 active:shadow-[1px_1px_0_var(--ink)] disabled:opacity-60"
       >
         {status === "sending" ? "sending..." : "send it over"}
         <span aria-hidden className="transition-transform duration-300 group-hover:rotate-90">

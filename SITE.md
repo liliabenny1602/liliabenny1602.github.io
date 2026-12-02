@@ -21,7 +21,7 @@
   - Small Noto fonts load only the decorative symbols so they look right on every device.
 
 ## Pages
-- **Home** (`/`) - A pink folder holding the fairy-winged oval frame, the main headline card with "book a call", and a taped meadow photo. Then "what i can take off your plate" (three taped notes), "how we work together" (three steps on lined notebook paper), "hi, i'm lilia" (a meadow photo plus a blue card), and a pink postage stamp asking "have a brand world that needs some care?".
+- **Home** (`/`) - A pink folder holding the fairy-winged oval frame, the main headline card with "book a call" (no extra line under the headline), and a taped meadow photo. Then "what i can take off your plate" (three taped notes), "how we work together" (three steps on lined notebook paper), "hi, i'm lilia" (a meadow photo plus a blue card), and a pink postage stamp asking "have a brand world that needs some care?".
 - **Services** (`/services`) - Five service cards in pink, blue, cream, sage and butter, each with a "good for" label, plus "not sure what you need?" with a "book a call" button.
 - **Work** (`/work`) - **Locked for now.** A pink postage stamp with a padlock, "Coming Soon" and a password box. Nothing is behind the lock: any password just shows "Coming Soon ♡". The finished project folders are saved in `components/WorkProjects.tsx` for when you're ready.
 - **About** (`/about`) - The "linkedin fairy" headline, an intro card, the fairy-winged frame, three "what working with me feels like" notes and a pink "why linkedin fairy?" card with a "say hello" button (emails you).
@@ -49,6 +49,7 @@
 - 2026-10-14: Connected the project to GitHub, made the "Coming Soon" stamp page, set up publishing to bylilia.me.
 - 2026-12-03: Replaced the coming-soon page with the full five-page site in a scrapbook-meets-fairy-meadow style, using the website copy. Not uploaded yet — bylilia.me still shows "Coming Soon" until you publish.
 - 2026-12-03: Removed the extra little labels (folder tab, typewriter index card, card numbers, photo caption). Page names above headlines are now in cursive. Cursive words are capitalized ("Lilia Benny"). Locked the Work page behind a "Coming Soon" padlock. Added your email.
+- 2026-12-03: Removed the line under the homepage headline and squared off the rounded corners (page edge, pink folder, buttons, form bubbles).
 - 2026-12-03: Shortened the footer line to "lilia benny ౨ৎ freelancer".
 
 ## How to Customize
