@@ -1,39 +1,59 @@
-# bylilia
+# lilia benny
 
-> A "coming soon" page for bylilia.me while the full site is being made.
+> i design, run and grow your brand's online world ♡ — websites, design systems, paid ads and organic content, on retainer.
 
 ## Brand Identity
-- Personality: soft, romantic, a little vintage — like a handwritten note pinned to a postage stamp
-- Inspiration: a "New Chapter / Coming Soon" stamp design (floral background, stamp, cream card), recolored all in pastel pink
+- Personality: soft, romantic and a little whimsical, like a scrapbook made in a daisy meadow. Lowercase writing, gentle and honest.
+- Inspiration: a pink fairy-winged oval frame on a blurry daisy meadow, and a scrapbook-style portfolio (cards, paper clips, tape and silver stars on cream paper inside an olive-green border).
+- Symbols: only the little symbols from the copy (౨ৎ ୨ৎ ᭪༊ ⟡ ʚ ♡ ʚ♡ɞ). Never emojis.
 - Colors:
-  - Pastel pink background `#F9E1E6` (called "rose")
-  - White flower drawings `#FFFFFF`
-  - Pastel pink stamp frame `#F5CED8`
-  - Cream card `#FBF8EF`
-  - Soft charcoal writing `#2E2B29`
-  - Deep berry accent for the link `#A8506B` (called "berry")
-- Fonts: **Pinyon Script** (the curly "Coming Soon") and **Italiana** (the thin capital letters)
+  - Olive green border around the whole site `#8C9A5B` (moss)
+  - Cream paper page `#F1EBDD` (parchment) and cream cards `#FBF8EF` (paper)
+  - Pink cards `#ECC1CD` (petal), deeper pink folder `#D59AAB` (blush)
+  - Pale blue cards `#CDDBE7` (sky), sage green cards `#B7C294` (sage), butter yellow `#F4EBBD` (butter)
+  - Fairy wing pinks `#F3C3D3` / `#DF8EAB`
+  - Soft charcoal writing `#2E2B29` (ink), deep berry for buttons and links `#A8506B` (berry)
+- Fonts:
+  - **Pinyon Script** (cursive): the "Lilia Benny" name, the page names above each page's headline ("Services", "About", "Contact"), "Coming Soon" and the step numbers. Every word in cursive starts with a capital letter.
+  - **Cormorant Garamond**: the big lowercase headlines
+  - **Work Sans**: normal reading text and the menu
+  - **Courier Prime**: typewriter text (form fields, "good for" notes)
+  - Small Noto fonts load only the decorative symbols so they look right on every device.
 
 ## Pages
-- **Homepage** (`/`) - A single centered pink postage stamp on a pastel pink floral background. On a computer, the stamp tilts gently toward the mouse. It says "Coming Soon" and has one link: "say hello on linkedin" (goes to linkedin.com/in/bylilia, opens in a new tab). Nothing else is on the site for now.
+- **Home** (`/`) - A pink folder holding the fairy-winged oval frame, the main headline card with "book a call", and a taped meadow photo. Then "what i can take off your plate" (three taped notes), "how we work together" (three steps on lined notebook paper), "hi, i'm lilia" (a meadow photo plus a blue card), and a pink postage stamp asking "have a brand world that needs some care?".
+- **Services** (`/services`) - Five service cards in pink, blue, cream, sage and butter, each with a "good for" label, plus "not sure what you need?" with a "book a call" button.
+- **Work** (`/work`) - **Locked for now.** A pink postage stamp with a padlock, "Coming Soon" and a password box. Nothing is behind the lock: any password just shows "Coming Soon ♡". The finished project folders are saved in `components/WorkProjects.tsx` for when you're ready.
+- **About** (`/about`) - The "linkedin fairy" headline, an intro card, the fairy-winged frame, three "what working with me feels like" notes and a pink "why linkedin fairy?" card with a "say hello" button (emails you).
+- **Contact** (`/contact`) - A typewriter-style form: name, email, brand and website, what you need help with (tap-to-pick bubbles), what you'd love to change, and "send it over".
 
 ## Components
-- **FloralBackdrop** (`components/FloralBackdrop.tsx`) - The repeating line drawings of flowers, buds and leafy sprigs behind everything.
-- **Stamp** (`components/Stamp.tsx`) - The pink postage stamp with wavy punched edges and a soft shadow.
-- **TiltOnHover** (`components/TiltOnHover.tsx`) - Makes the stamp tilt toward the mouse. Phones don't tilt.
+- **Menu bar** (`components/Nav.tsx`) - home, services, work on the left; "Lilia Benny" in script in the middle; about, contact on the right. On phones it becomes a "menu" button.
+- **Footer** (`components/Footer.tsx`) - "lilia benny ౨ৎ freelancer", links to every page plus LinkedIn and your email, and a huge outlined "Lilia Benny" signature.
+- **Decorations** (`components/Decor.tsx`) - Fairy wings, oval mirror frame, silver sparkle stars, paper clips, tape, daisies, swirly flourish and the instant photo.
+- **Cards, buttons and headings** (`components/Paper.tsx`)
+- **Contact form** (`components/ContactForm.tsx`), **Work lock** (`components/WorkLock.tsx`)
+- **Stamp** and **TiltOnHover** - The pink postage stamp and the gentle mouse tilt.
+
+## Settings (in `lib/site.ts`)
+- `email` — sweetiramisuparfait@gmail.com (shown in the footer and used by the form).
+- `formEndpoint` — empty for now. Add a form service link (for example a free Formspree form) so notes land straight in your inbox. Until then, "send it over" opens the visitor's email app with their note addressed to you.
+- `bookingUrl` — empty for now. Add a Calendly or Cal.com link; until then "book a call" goes to the contact page.
 
 ## Hosting
-- Hosted on GitHub Pages from the GitHub project `liliabenny1602/liliabenny1602.github.io`, at **bylilia.me**.
+- Hosted on GitHub Pages from `liliabenny1602/liliabenny1602.github.io`, at **bylilia.me**.
 - The domain lives in `public/CNAME` — don't delete it.
-- Every upload to GitHub automatically rebuilds and republishes the site (takes about a minute). The instructions for this are in `.github/workflows/deploy.yml`.
+- Every upload to GitHub automatically rebuilds and republishes the site (about a minute).
 
 ## Recent Changes
-- 2026-10-14: Connected the project to GitHub.
-- 2026-10-14: Replaced the starter page with the "Coming Soon" stamp page and LinkedIn link.
-- 2026-10-14: Switched the colors to pastel pinks, removed the gold pin and star divider, and added the mouse tilt on the stamp.
-- 2026-10-14: Set up automatic publishing to bylilia.me through GitHub Pages.
+- 2026-10-14: Connected the project to GitHub, made the "Coming Soon" stamp page, set up publishing to bylilia.me.
+- 2026-12-03: Replaced the coming-soon page with the full five-page site in a scrapbook-meets-fairy-meadow style, using the website copy. Not uploaded yet — bylilia.me still shows "Coming Soon" until you publish.
+- 2026-12-03: Removed the extra little labels (folder tab, typewriter index card, card numbers, photo caption). Page names above headlines are now in cursive. Cursive words are capitalized ("Lilia Benny"). Locked the Work page behind a "Coming Soon" padlock. Added your email.
+- 2026-12-03: Shortened the footer line to "lilia benny ౨ৎ freelancer".
 
 ## How to Customize
-- To change the colors: edit the color list at the top of `app/globals.css`.
-- To change the words: edit `app/page.tsx` ("Coming", "Soon", "say hello on linkedin").
-- To change the LinkedIn link: edit the `href` link in `app/page.tsx`.
+- To change colors: edit the color list at the top of `app/globals.css`.
+- To change your email, booking link or form service: edit `lib/site.ts`.
+- To open the Work page: in `app/work/page.tsx`, swap the lock for the project folders saved in `components/WorkProjects.tsx`, and fill in the [bracket] placeholders.
+- To use a real photo instead of the meadow: put it in `public/` and pass `src="/photo.jpg"` to `WingedFrame` or `Polaroid`.
+- To change words: each page's text is in its own file in `app/` (for example `app/services/page.tsx`).

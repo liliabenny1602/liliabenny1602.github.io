@@ -1,34 +1,98 @@
 @import "tailwindcss";
 
+/* lilia benny palette: a scrapbook on a meadow */
 :root {
-  --rose: #f9e1e6;
-  --line: #ffffff;
-  --stamp: #f5ced8;
-  --paper: #fbf8ef;
-  --ink: #2e2b29;
-  --berry: #a8506b;
+  --moss: #8c9a5b; /* olive frame around the whole site */
+  --parchment: #f1ebdd; /* the big paper sheet */
+  --paper: #fbf8ef; /* cream cards */
+  --petal: #ecc1cd; /* soft pink card */
+  --blush: #d59aab; /* deeper pink folder */
+  --sky: #cddbe7; /* pale blue card */
+  --sage: #b7c294; /* sage green card */
+  --butter: #f4ebbd; /* buttery yellow tape and notes */
+  --wing: #f3c3d3; /* fairy wing fill */
+  --wingline: #df8eab; /* fairy wing lines */
+  --ink: #2e2b29; /* soft charcoal writing */
+  --berry: #a8506b; /* accent for buttons and links */
+  --stamp: #f5ced8; /* pink postage stamp */
+
+  /* fonts that hold the little symbols like ౨ৎ ୨ৎ ᭪༊ ⟡ ʚ♡ɞ */
+  --sym-fonts: "Noto Sans Math", "Noto Sans Symbols 2", "Noto Sans Telugu", "Noto Sans Bengali",
+    "Noto Sans Oriya", "Noto Sans Balinese", "Noto Serif Tibetan", "Noto Sans";
 }
 
 @theme inline {
-  --color-rose: var(--rose);
-  --color-line: var(--line);
-  --color-stamp: var(--stamp);
+  --color-moss: var(--moss);
+  --color-parchment: var(--parchment);
   --color-paper: var(--paper);
+  --color-petal: var(--petal);
+  --color-blush: var(--blush);
+  --color-sky: var(--sky);
+  --color-sage: var(--sage);
+  --color-butter: var(--butter);
+  --color-wing: var(--wing);
+  --color-wingline: var(--wingline);
   --color-ink: var(--ink);
   --color-berry: var(--berry);
-  --font-script: var(--font-script);
-  --font-display: var(--font-display);
+  --color-stamp: var(--stamp);
+
+  --font-script: var(--font-pinyon), var(--sym-fonts), cursive;
+  --font-serif: var(--font-cormorant), var(--sym-fonts), serif;
+  --font-sans: var(--font-work), var(--sym-fonts), sans-serif;
+  --font-type: var(--font-courier), var(--sym-fonts), monospace;
 }
 
 body {
-  background: var(--rose);
+  background: var(--moss);
   color: var(--ink);
+}
+
+::selection {
+  background: var(--petal);
+  color: var(--ink);
+}
+
+/* Fine film grain over the paper, like the inspiration photos */
+.grain {
+  position: relative;
+  isolation: isolate;
+}
+.grain::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 50;
+  pointer-events: none;
+  border-radius: inherit;
+  opacity: 0.22;
+  mix-blend-mode: multiply;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.45 0 0 0 0 0.4 0 0 0 0 0.32 0 0 0 0.35 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+/* Ruled notebook paper */
+.ruled {
+  background-color: var(--paper);
+  background-image:
+    linear-gradient(90deg, transparent 2.6rem, rgba(168, 80, 107, 0.35) 2.6rem, rgba(168, 80, 107, 0.35) calc(2.6rem + 1px), transparent calc(2.6rem + 1px)),
+    repeating-linear-gradient(to bottom, transparent 0, transparent calc(2rem - 1px), rgba(120, 140, 170, 0.28) calc(2rem - 1px), rgba(120, 140, 170, 0.28) 2rem);
+  background-position: 0 1.25rem;
+}
+
+/* Washi tape with torn ends */
+.tape {
+  clip-path: polygon(0 8%, 4% 0, 8% 10%, 12% 0, 88% 0, 92% 10%, 96% 0, 100% 8%, 100% 92%, 96% 100%, 92% 90%, 88% 100%, 12% 100%, 8% 90%, 4% 100%, 0 92%);
+}
+
+/* Giant outlined name in the footer */
+.outline-script {
+  color: transparent;
+  -webkit-text-stroke: 1px rgba(46, 43, 41, 0.28);
 }
 
 @keyframes settle {
   from {
     opacity: 0;
-    transform: translateY(14px) rotate(-1.5deg);
+    transform: translateY(16px) rotate(var(--settle-turn, -1.5deg));
   }
   to {
     opacity: 1;
@@ -39,7 +103,7 @@ body {
 @keyframes fade-up {
   from {
     opacity: 0;
-    transform: translateY(8px);
+    transform: translateY(10px);
   }
   to {
     opacity: 1;
@@ -47,19 +111,46 @@ body {
   }
 }
 
+@keyframes flutter {
+  0%,
+  100% {
+    transform: scaleX(1);
+  }
+  50% {
+    transform: scaleX(0.9);
+  }
+}
+
+@keyframes twinkle {
+  0%,
+  100% {
+    transform: scale(1) rotate(0deg);
+    opacity: 1;
+  }
+  50% {
+    transform: scale(0.82) rotate(12deg);
+    opacity: 0.8;
+  }
+}
+
 .animate-settle {
   animation: settle 1s cubic-bezier(0.22, 1, 0.36, 1) both;
 }
-
 .animate-fade-up {
   animation: fade-up 0.9s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+.animate-flutter {
+  animation: flutter 3.2s ease-in-out infinite;
+}
+.animate-twinkle {
+  animation: twinkle 4s ease-in-out infinite;
 }
 
 @media (prefers-reduced-motion: reduce) {
   .animate-settle,
-  .animate-fade-up {
+  .animate-fade-up,
+  .animate-flutter,
+  .animate-twinkle {
     animation: none;
   }
 }
-
-/* bylilia coming-soon palette (pink) */
