@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Daisy, Sparkle } from "@/components/Decor";
+import { Daisy, Padlock, Sparkle } from "@/components/Decor";
 import { Stamp } from "@/components/Stamp";
 import { TiltOnHover } from "@/components/TiltOnHover";
 import { WorkLock } from "@/components/WorkLock";
@@ -10,18 +10,6 @@ export const metadata: Metadata = {
 };
 
 // Locked for now. The finished project folders are saved in components/WorkProjects.tsx.
-function Padlock() {
-  return (
-    <svg aria-hidden viewBox="0 0 64 76" className="mx-auto w-14">
-      <path d="M18 34 V22 a14 14 0 0 1 28 0 V34" fill="none" stroke="#9a98a3" strokeWidth="5" strokeLinecap="round" />
-      <path d="M18 34 V22 a14 14 0 0 1 28 0 V34" fill="none" stroke="#e9e7ee" strokeWidth="1.4" strokeLinecap="round" transform="translate(-1 -1)" />
-      <rect x="6" y="32" width="52" height="40" rx="8" fill="var(--wing)" stroke="var(--wingline)" strokeWidth="2" />
-      <circle cx="32" cy="49" r="5" fill="var(--berry)" />
-      <path d="M32 52 V61" stroke="var(--berry)" strokeWidth="3.4" strokeLinecap="round" />
-    </svg>
-  );
-}
-
 export default function Work() {
   return (
     <section className="px-5 pt-20 sm:px-10">

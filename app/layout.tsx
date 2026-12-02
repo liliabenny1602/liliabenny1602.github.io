@@ -35,7 +35,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
       <head>
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="" />
-        <link rel="stylesheet" href={symbolFonts} />
+        <link rel="stylesheet" href={symbolFonts} crossOrigin="anonymous" />
       </head>
       <body className="font-sans antialiased p-2 sm:p-3.5">
         <div className="grain min-h-[calc(100svh-1rem)] overflow-hidden bg-parchment sm:min-h-[calc(100svh-1.75rem)]">

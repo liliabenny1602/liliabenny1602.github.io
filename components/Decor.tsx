@@ -261,10 +261,20 @@ export function OrnateFrame({
 }
 
 /* The oval frame flanked by fluttering fairy wings */
-export function WingedFrame({ className = "", src, alt }: { className?: string; src?: string; alt?: string }) {
+export function WingedFrame({
+  className = "",
+  src,
+  alt,
+  flutter = true,
+}: {
+  className?: string;
+  src?: string;
+  alt?: string;
+  flutter?: boolean;
+}) {
   return (
     <div className={`relative ${className}`}>
-      <FairyWings className="absolute left-1/2 top-[16%] w-[160%] -translate-x-1/2 drop-shadow-[0_6px_10px_rgba(160,70,100,0.18)]" />
+      <FairyWings flutter={flutter} className="absolute left-1/2 top-[16%] w-[160%] -translate-x-1/2 drop-shadow-[0_6px_10px_rgba(160,70,100,0.18)]" />
       <OrnateFrame src={src} alt={alt} className="relative w-full drop-shadow-[0_8px_16px_rgba(90,60,50,0.18)]" />
     </div>
   );
@@ -320,6 +330,19 @@ export function Clover({ className = "", size = 110 }: { className?: string; siz
         </g>
       ))}
       <circle r="2.4" fill="#7f8f55" />
+    </svg>
+  );
+}
+
+/* Little pink padlock */
+export function Padlock({ className = "mx-auto w-14" }: { className?: string }) {
+  return (
+    <svg aria-hidden viewBox="0 0 64 76" className={className}>
+      <path d="M18 34 V22 a14 14 0 0 1 28 0 V34" fill="none" stroke="#9a98a3" strokeWidth="5" strokeLinecap="round" />
+      <path d="M18 34 V22 a14 14 0 0 1 28 0 V34" fill="none" stroke="#e9e7ee" strokeWidth="1.4" strokeLinecap="round" transform="translate(-1 -1)" />
+      <rect x="6" y="32" width="52" height="40" rx="8" fill="var(--wing)" stroke="var(--wingline)" strokeWidth="2" />
+      <circle cx="32" cy="49" r="5" fill="var(--berry)" />
+      <path d="M32 52 V61" stroke="var(--berry)" strokeWidth="3.4" strokeLinecap="round" />
     </svg>
   );
 }
